@@ -17,7 +17,8 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit;border-r
 #stb{position:absolute;inset:0 0 auto;height:59px;z-index:40;pointer-events:none}#hom{position:absolute;left:50%;bottom:8px;width:134px;height:5px;margin-left:-67px;border-radius:100px;background:#7e7e7e;z-index:40;pointer-events:none}
 #guide{width:250px;flex:none;max-height:calc(100dvh - 48px);overflow-y:auto;scrollbar-width:none}#guide .lg{font:700 34px/1.2 'Montserrat Alternates';letter-spacing:-.03em}#guide>p{color:var(--mut);margin:8px 0 22px}#guide nav button{display:block;width:100%;min-height:44px;border-top:1px solid #0000001a;font-size:16px;font-weight:600}#guide nav button:hover{color:var(--mut)}[data-mode=dark] #guide nav button{border-color:#fff2}
 @media(max-width:759px){#guide{display:none}}
-@media(max-width:480px){:root{--st:calc(env(safe-area-inset-top,0px) + 6px);--db:calc(env(safe-area-inset-bottom,0px) + 18px)}#stage{padding:0}#phone{width:100%;height:100dvh;border-radius:0;box-shadow:none}#stb,#hom{display:none}}
+/* 휴대폰과 태블릿: 기기 틀 없이 앱 화면만 */
+@media (max-width:480px),(hover:none) and (pointer:coarse){:root{--st:calc(env(safe-area-inset-top,0px) + 6px);--db:calc(env(safe-area-inset-bottom,0px) + 18px)}body{background:var(--bg)}#stage{padding:0}#phone{width:100%;max-width:560px;height:100dvh;border-radius:0;box-shadow:none}#guide,#stb,#hom{display:none}}
 
 /* 공간 */
 #space{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;z-index:0}#space.dr{cursor:grabbing}#space>*{position:absolute;left:0;top:0}#nodes{isolation:isolate;width:100%;height:100%}#gl{pointer-events:none;width:100%;height:100%}#wires{width:100%;height:100%;pointer-events:none;overflow:visible}
